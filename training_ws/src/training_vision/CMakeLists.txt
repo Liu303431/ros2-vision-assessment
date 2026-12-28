@@ -1,0 +1,6 @@
+cmake_minimum_required(VERSION 3.16)
+project(training_vision)
+find_package(ament_cmake REQUIRED)
+install(DIRECTORY model DESTINATION share/${PROJECT_NAME})
+install(PROGRAMS scripts/align.py scripts/detector.py scripts/servo.py DESTINATION lib/${PROJECT_NAME})
+ament_package()

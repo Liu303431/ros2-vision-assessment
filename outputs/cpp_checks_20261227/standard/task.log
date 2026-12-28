@@ -1,0 +1,6 @@
+[INFO] [1798362136.950450627] [pickup_cpp]: /suction/sealed = False
+[INFO] [1798362139.952108463] [pickup_cpp]: Trajectory completed [0.000000, 0.626355, -0.714104, 1.658546]
+[INFO] [1798362142.953027382] [pickup_cpp]: Trajectory completed [0.000000, 0.826116, -0.306209, 1.050890]
+[INFO] [1798362142.956087751] [pickup_cpp]: /suction/sealed = True
+[INFO] [1798362145.957158072] [pickup_cpp]: Trajectory completed [0.000000, 0.626355, -0.714104, 1.658546]
+[INFO] [1798362145.957373653] [pickup_cpp]: Lift finished with seal active

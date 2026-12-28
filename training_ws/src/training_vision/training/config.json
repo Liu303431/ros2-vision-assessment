@@ -1,0 +1,14 @@
+{
+  "names": ["food","tool","instrument","medicine"],
+  "seed": 716,
+  "train": 2400,
+  "val": 400,
+  "epochs": 28,
+  "batch": 384,
+  "lr": 0.0015,
+  "hidden": [96, 48],
+  "scales": [32,48,72,104],
+  "kernel": 16,
+  "stride": 4,
+  "anchor": 12
+}

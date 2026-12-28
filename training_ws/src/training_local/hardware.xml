@@ -1,0 +1,3 @@
+<library path="local_system">
+  <class name="training_local/GazeboSystem" type="training_local::GazeboSystem" base_class_type="hardware_interface::SystemInterface"/>
+</library>

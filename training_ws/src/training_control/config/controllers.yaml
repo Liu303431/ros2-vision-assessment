@@ -1,0 +1,27 @@
+controller_manager:
+  ros__parameters:
+    update_rate: 100
+    use_sim_time: true
+    joint_state_broadcaster:
+      type: joint_state_broadcaster/JointStateBroadcaster
+    base:
+      type: diff_drive_controller/DiffDriveController
+    arm:
+      type: joint_trajectory_controller/JointTrajectoryController
+base:
+  ros__parameters:
+    left_wheel_names: [front_left_wheel_joint, rear_left_wheel_joint]
+    right_wheel_names: [front_right_wheel_joint, rear_right_wheel_joint]
+    wheel_separation: 0.30
+    wheel_radius: 0.07
+    base_frame_id: base_footprint
+    odom_frame_id: odom
+    position_feedback: true
+    open_loop: false
+    cmd_vel_timeout: 0.5
+    publish_rate: 50.0
+arm:
+  ros__parameters:
+    joints: [arm_1_joint, arm_2_joint, arm_3_joint, arm_4_joint]
+    command_interfaces: [position]
+    state_interfaces: [position, velocity]
